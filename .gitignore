@@ -13,3 +13,6 @@ coverage/
 *.njsproj
 *.sln
 *.sw?
+
+SOCIAL_POSTS.md
+BLOG.md

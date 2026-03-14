@@ -1,10 +1,10 @@
-# 🔥 The Dumpster Fire: Incident Response Simulator
+# The Dumpster Fire: Incident Response Simulator
 
 **The Dumpster Fire** is a high-pressure, text-based simulation designed to test a software engineer's problem-solving, technical intuition, and communication skills during a production outage. 
 
 In this scenario, you are the lead engineer at **FastCart**, an e-commerce platform facing a SEV-1 outage during its biggest flash sale of the year. With the CEO breathing down your neck and a panicked junior dev suggesting red herrings, can you find the root cause and fix the "Dumpster Fire" before time runs out?
 
-## 🚀 Features
+## Features
 
 - **Interactive Terminal**: A custom-built terminal component that simulates `kubectl`, `psql`, and standard bash commands.
 - **Slack-Style Messaging**: Real-time interaction with Sam (Junior Dev) and Alex (CEO) to simulate the social pressure of an incident.
@@ -21,7 +21,7 @@ In this scenario, you are the lead engineer at **FastCart**, an e-commerce platf
 - **Vite**: As the lightning-fast build tool.
 - **LocalStorage**: For persisting candidate reports (can be upgraded to Firebase).
 
-## 🏗️ Architecture
+## Architecture
 
 The application is built as a state-driven Single Page Application (SPA).
 
@@ -46,7 +46,7 @@ if (lowerCmd.includes('kubectl describe pod') && lowerCmd.includes('api-gateway'
 }
 ```
 
-## 🚦 Getting Started
+## Getting Started
 
 ### Prerequisites
 - Node.js (v18+)
@@ -55,7 +55,7 @@ if (lowerCmd.includes('kubectl describe pod') && lowerCmd.includes('api-gateway'
 ### Installation
 1. Clone the repository:
    ```bash
-   git clone https://github.com/your-repo/dumpster-fire.git
+   git clone https://github.com/harishkotra/dumpster-fire.git
    ```
 2. Install dependencies:
    ```bash
@@ -72,7 +72,7 @@ if (lowerCmd.includes('kubectl describe pod') && lowerCmd.includes('api-gateway'
    npm run dev
    ```
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions! Whether it's a new scenario, better terminal commands, or UI improvements.
 
@@ -88,6 +88,3 @@ We welcome contributions! Whether it's a new scenario, better terminal commands,
 - **Multiplayer Mode**: Allow two engineers to collaborate in the same terminal via WebSockets.
 - **Voice Integration**: Use the Gemini Live API to have the CEO actually "call" the candidate.
 - **Firebase Integration**: Move reports from LocalStorage to a real-time Firestore database.
-
-## 📄 License
-Distributed under the Apache-2.0 License. See `LICENSE` for more information.
