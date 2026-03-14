@@ -118,9 +118,9 @@ export default function App() {
   // --- Auth Logic ---
 
   const handleLogin = () => {
-    const meta = import.meta as any;
-    const candidateCode = meta.env.VITE_CANDIDATE_CODE || "START123";
-    const adminCode = meta.env.VITE_ADMIN_CODE || "ADMIN99";
+    const env = (import.meta as any).env || {};
+    const candidateCode = env.VITE_CANDIDATE_CODE || "START123";
+    const adminCode = env.VITE_ADMIN_CODE || "ADMIN99";
 
     if (authCode === adminCode) {
       setGameState('admin');
