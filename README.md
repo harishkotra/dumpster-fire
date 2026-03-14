@@ -4,6 +4,10 @@
 
 In this scenario, you are the lead engineer at **FastCart**, an e-commerce platform facing a SEV-1 outage during its biggest flash sale of the year. With the CEO breathing down your neck and a panicked junior dev suggesting red herrings, can you find the root cause and fix the "Dumpster Fire" before time runs out?
 
+<img src="https://i.ibb.co/1YkBdfFj/Screenshot-at-Mar-14-09-20-39.png" alt="Screenshot at Mar 14 09 20 39" border="0">
+<img src="https://i.ibb.co/4RDzKdyK/Screenshot-at-Mar-14-09-23-34.png" alt="Screenshot at Mar 14 09 23 34" border="0">
+<img src="https://i.ibb.co/zVQ45dgS/Screenshot-at-Mar-14-09-24-17.png" alt="Screenshot at Mar 14 09 24 17" border="0">
+
 ## Features
 
 - **Interactive Terminal**: A custom-built terminal component that simulates `kubectl`, `psql`, and standard bash commands.
